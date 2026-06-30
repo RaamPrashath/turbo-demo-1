@@ -1,0 +1,16 @@
+[
+  {
+    "name": "app-react-one",
+    "repo": "https://github.com/RaamPrashath/app-react-one.git",
+    "path": "apps/app-react-one",
+    "branch": "main",
+    "commit": "c5108a446101df6d6be0ee942484520afc1518c9"
+  },
+  {
+    "name": "app-react-two",
+    "repo": "https://github.com/RaamPrashath/app-react-two.git",
+    "path": "apps/app-react-two",
+    "branch": "main",
+    "commit": "latest"
+  }
+]
